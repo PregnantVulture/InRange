@@ -52,7 +52,7 @@ export default function MealChoicePage() {
               </div>
               <h3 className="text-2xl font-bold text-gray-900 mb-3">AI Smart Scan</h3>
               <p className="text-gray-600 leading-relaxed">
-                Powered by Omniroute AI. Snap photos of your plate or packaged nutrition labels to instantly estimate calories, macros, and sugar content.
+                Powered by advanced image AI. Snap photos of your plate or packaged nutrition labels to instantly estimate calories, macros, and sugar content.
               </p>
             </div>
             <div className="mt-8 pt-4 border-t border-gray-100 flex items-center text-emerald-600 font-semibold group-hover:translate-x-1 transition-transform">

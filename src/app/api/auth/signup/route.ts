@@ -6,11 +6,17 @@ export async function POST(request: NextRequest) {
   try {
     const body = await request.json();
 
+    // Clean email if provided
+    if (body.email) {
+      body.email = body.email.trim().toLowerCase();
+    }
+
     // Validate input
     const result = signupSchema.safeParse(body);
     if (!result.success) {
+      const firstError = Object.values(result.error.flatten().fieldErrors)[0]?.[0] || 'Validation failed';
       return NextResponse.json(
-        { error: 'Validation failed', details: result.error.flatten() },
+        { error: firstError, details: result.error.flatten() },
         { status: 400 }
       );
     }

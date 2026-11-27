@@ -6,6 +6,10 @@ export async function POST(request: NextRequest) {
   try {
     const body = await request.json();
 
+    if (body.email) {
+      body.email = body.email.trim().toLowerCase();
+    }
+
     // Validate input
     const result = loginSchema.safeParse(body);
     if (!result.success) {
