@@ -75,9 +75,9 @@ export default function Home() {
                   <p className="text-xs text-gray-500 dark:text-gray-400">Continuous Log • Sensor Active (11d remaining)</p>
                 </div>
               </div>
-              <div className="bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-400 text-xs font-bold px-3 py-1.5 rounded-full border border-emerald-200 dark:border-emerald-800 flex items-center gap-1.5">
-                <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                Time-in-Range (Today): 88% <span className="font-normal text-emerald-600 dark:text-emerald-400">Target &gt; 70%</span>
+              <div className="bg-[#d6cbb6]/60 dark:bg-zinc-800/90 text-[#090D16] dark:text-gray-200 text-xs font-semibold px-4 py-2 rounded-2xl border border-[#c4b9a2] dark:border-zinc-700 flex items-center gap-2.5 shadow-xs">
+                <span>Time-in-Range: <strong className="font-bold text-[#090D16] dark:text-white">88%</strong></span>
+                <span className="text-[11px] opacity-75 border-l border-current/20 pl-2">Target &gt; 70%</span>
               </div>
             </div>
 
@@ -87,7 +87,7 @@ export default function Home() {
                 <div>
                   <div className="flex justify-between items-center mb-2">
                     <span className="text-xs font-bold text-gray-500 dark:text-gray-400 uppercase tracking-wider">Fasting Reading</span>
-                    <span className="text-xs font-bold px-2.5 py-0.5 bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-400 rounded-full border border-emerald-200 dark:border-emerald-800">In Range</span>
+                    <span className="text-xs font-bold px-2.5 py-0.5 bg-indigo-50 dark:bg-indigo-950/40 text-indigo-700 dark:text-indigo-300 rounded-full border border-indigo-200 dark:border-indigo-800">In Range</span>
                   </div>
                   <div className="text-3xl font-extrabold text-gray-900 dark:text-white mb-1">
                     104 <span className="text-sm font-normal text-gray-500 dark:text-gray-400">mg/dL</span>
@@ -96,7 +96,7 @@ export default function Home() {
                 </div>
                 <div className="mt-4 pt-3 border-t border-gray-200 dark:border-zinc-800 flex justify-between items-center text-xs">
                   <span className="text-gray-500 dark:text-gray-400">Target: 70–130 mg/dL</span>
-                  <span className="text-[#090D16] dark:text-[#60A5FA] font-bold">&rarr; Steady</span>
+                  <span className="text-[#090D16] dark:text-[#60A5FA] font-bold">&rarr; In Range</span>
                 </div>
               </div>
 
@@ -105,14 +105,14 @@ export default function Home() {
                 <div>
                   <div className="flex justify-between items-center mb-2">
                     <span className="text-xs font-bold text-gray-500 dark:text-gray-400 uppercase tracking-wider">Logged Lunch (1:30 PM)</span>
-                    <span className="text-xs font-bold px-2.5 py-0.5 bg-indigo-50 dark:bg-indigo-950/40 text-indigo-700 dark:text-indigo-300 rounded-full border border-indigo-200 dark:border-indigo-800">In Range</span>
+                    <span className="text-xs font-bold px-2.5 py-0.5 bg-indigo-50 dark:bg-indigo-950/40 text-indigo-700 dark:text-indigo-300 rounded-full border border-indigo-200 dark:border-indigo-800 whitespace-nowrap">In Range</span>
                   </div>
                   <h5 className="font-bold text-gray-900 dark:text-white text-sm mb-1 truncate">2 Phulkas + Moong Dal ...</h5>
                   <p className="text-xs text-gray-500 dark:text-gray-400">42g net carbs • 14g fiber</p>
                 </div>
                 <div className="mt-4 pt-3 border-t border-gray-200 dark:border-zinc-800 flex justify-between items-center text-xs">
                   <span className="text-gray-500 dark:text-gray-400">Glycemic impact</span>
-                  <span className="text-emerald-700 dark:text-emerald-400 font-bold">In Range (+18 mg/dL post)</span>
+                  <span className="text-indigo-700 dark:text-indigo-300 font-bold">In Range (+18 mg/dL post)</span>
                 </div>
               </div>
 
@@ -127,7 +127,7 @@ export default function Home() {
                   <p className="text-xs text-gray-500 dark:text-gray-400">After dinner • 1 Tablet</p>
                 </div>
                 <div className="mt-4 pt-3 border-t border-gray-200 dark:border-zinc-800 flex justify-between items-center text-xs">
-                  <span className="text-emerald-700 dark:text-emerald-400 font-bold flex items-center gap-1">✓ Dose Confirmed</span>
+                  <span className="text-indigo-700 dark:text-indigo-300 font-bold flex items-center gap-1">✓ Dose Confirmed</span>
                   <span className="text-[#090D16] dark:text-[#60A5FA] font-semibold cursor-pointer hover:underline">Reschedule</span>
                 </div>
               </div>
@@ -163,10 +163,10 @@ export default function Home() {
               <div className="bg-[#fcfaf5] dark:bg-zinc-900 rounded-2xl p-4 border border-[#d6cbb6] dark:border-zinc-800 text-xs space-y-2 shadow-xs">
                 <div className="flex justify-between font-semibold text-gray-700 dark:text-gray-300">
                   <span>Pre-meal vs 2h Post-meal Target</span>
-                  <span className="text-emerald-700 dark:text-emerald-400">70–130 mg/dL</span>
+                  <span className="text-indigo-700 dark:text-indigo-300">70–130 mg/dL</span>
                 </div>
                 <div className="w-full bg-gray-200 dark:bg-zinc-800 rounded-full h-2">
-                  <div className="bg-emerald-500 h-2 rounded-full" style={{ width: '85%' }}></div>
+                  <div className="bg-indigo-600 dark:bg-[#60A5FA] h-2 rounded-full" style={{ width: '85%' }}></div>
                 </div>
                 <div className="flex justify-between text-gray-500 dark:text-gray-400">
                   <span>In-target range</span>
@@ -202,7 +202,7 @@ export default function Home() {
                 </div>
                 <div className="pt-2 border-t border-[#d6cbb6] dark:border-zinc-800 flex justify-between font-bold text-gray-900 dark:text-white">
                   <span>Estimated Glycemic Load</span>
-                  <span className="text-emerald-700 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/40 px-2 py-0.5 rounded border border-emerald-200 dark:border-emerald-800">In Range (11 GL)</span>
+                  <span className="text-indigo-700 dark:text-indigo-300 bg-indigo-50 dark:bg-indigo-950/40 px-2.5 py-1 rounded-md border border-indigo-200 dark:border-indigo-800 text-xs font-bold whitespace-nowrap">In Range (11 GL)</span>
                 </div>
               </div>
             </div>
@@ -224,12 +224,12 @@ export default function Home() {
                   <div className="bg-white dark:bg-zinc-800 p-2 rounded-xl border border-[#d6cbb6] dark:border-zinc-700 shadow-xs">
                     <p className="text-[10px] text-gray-500 dark:text-gray-400">Morning</p>
                     <p className="font-bold text-gray-900 dark:text-white">8:00 AM</p>
-                    <span className="text-emerald-600 dark:text-emerald-400 font-bold">✓</span>
+                    <span className="text-indigo-600 dark:text-indigo-400 font-bold">✓</span>
                   </div>
                   <div className="bg-white dark:bg-zinc-800 p-2 rounded border border-[#d6cbb6] dark:border-zinc-700 shadow-xs">
                     <p className="text-[10px] text-gray-500 dark:text-gray-400">Afternoon</p>
                     <p className="font-bold text-gray-900 dark:text-white">1:30 PM</p>
-                    <span className="text-emerald-600 dark:text-emerald-400 font-bold">✓</span>
+                    <span className="text-indigo-600 dark:text-indigo-400 font-bold">✓</span>
                   </div>
                   <div className="bg-white dark:bg-zinc-800 p-2 rounded-xl border border-[#090D16] dark:border-[#60A5FA] bg-[#090D16]/5 dark:bg-[#60A5FA]/10 shadow-xs">
                     <p className="text-[10px] text-[#090D16] dark:text-[#60A5FA] font-bold">Night</p>
@@ -239,7 +239,7 @@ export default function Home() {
                 </div>
                 <div className="pt-1 flex justify-between text-[11px] text-gray-500 dark:text-gray-400">
                   <span>IVR Voice Call Alert</span>
-                  <span className="text-emerald-700 dark:text-emerald-400 font-bold">Configured</span>
+                  <span className="text-indigo-700 dark:text-indigo-300 font-bold">Configured</span>
                 </div>
               </div>
             </div>
@@ -350,22 +350,21 @@ export default function Home() {
             <div className="bg-[#fcfaf5] dark:bg-zinc-900 p-6 rounded-2xl border border-[#d6cbb6] dark:border-zinc-800 shadow-md">
               <div className="flex justify-between items-center mb-4 pb-3 border-b border-gray-200 dark:border-zinc-800">
                 <span className="text-xs font-bold uppercase tracking-wider text-gray-500 dark:text-gray-400">Remote Family Watch</span>
-                <span className="w-2.5 h-2.5 bg-emerald-500 rounded-full animate-pulse"></span>
               </div>
               <div className="space-y-3">
                 <div className="bg-white dark:bg-zinc-800 p-4 rounded-xl border border-[#d6cbb6] dark:border-zinc-700 shadow-xs flex justify-between items-center">
                   <div>
                     <p className="font-bold text-gray-900 dark:text-white text-sm">Mummy&apos;s Glucose</p>
-                    <p className="text-xs text-emerald-700 dark:text-emerald-400 font-medium">✓ Post-Breakfast: 138 mg/dL</p>
+                    <p className="text-xs text-indigo-700 dark:text-indigo-300 font-medium">✓ Post-Breakfast: 138 mg/dL</p>
                   </div>
-                  <span className="text-xs bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-400 font-bold px-2.5 py-1 rounded-full border border-emerald-200 dark:border-emerald-800">In Range</span>
+                  <span className="text-xs bg-indigo-50 dark:bg-indigo-950/40 text-indigo-700 dark:text-indigo-300 font-bold px-2.5 py-1 rounded-full border border-indigo-200 dark:border-indigo-800">In Range</span>
                 </div>
                 <div className="bg-white dark:bg-zinc-800 p-4 rounded-xl border border-[#d6cbb6] dark:border-zinc-700 shadow-xs flex justify-between items-center">
                   <div>
                     <p className="font-bold text-gray-900 dark:text-white text-sm">Papa&apos;s Glucose</p>
                     <p className="text-xs text-[#090D16] dark:text-[#60A5FA] font-medium">✓ Fasting: 104 mg/dL</p>
                   </div>
-                  <span className="text-xs bg-[#090D16]/10 dark:bg-[#60A5FA]/10 text-[#090D16] dark:text-[#60A5FA] font-bold px-2.5 py-1 rounded-full border border-[#090D16]/20 dark:border-[#60A5FA]/20">In Range</span>
+                  <span className="text-xs bg-indigo-50 dark:bg-indigo-950/40 text-indigo-700 dark:text-indigo-300 font-bold px-2.5 py-1 rounded-full border border-indigo-200 dark:border-indigo-800">In Range</span>
                 </div>
               </div>
               <div className="mt-4 pt-3 text-center">
