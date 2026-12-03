@@ -3,6 +3,7 @@
 import { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
 import Link from 'next/link';
+import ThemeToggle from '@/components/ThemeToggle';
 
 interface User {
   id: number;
@@ -109,18 +110,19 @@ export default function DashboardPage() {
   }
 
   return (
-    <div className="min-h-screen bg-gray-50">
+    <div className="min-h-screen bg-gray-50 dark:bg-[#090D16] text-gray-900 dark:text-white transition-colors duration-300">
       {/* Header */}
-      <header className="bg-white shadow-sm border-b border-gray-100">
+      <header className="bg-white dark:bg-[#111827] shadow-sm border-b border-gray-100 dark:border-zinc-800">
         <div className="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
-          <h1 className="text-xl font-extrabold text-blue-600 tracking-tight">InRange</h1>
-          <div className="flex items-center gap-4">
-            <span className="text-sm font-semibold text-gray-700 hidden sm:inline">
+          <h1 className="text-xl font-extrabold text-blue-600 dark:text-[#60A5FA] tracking-tight">InRange</h1>
+          <div className="flex items-center gap-3">
+            <span className="text-sm font-semibold text-gray-700 dark:text-gray-300 hidden sm:inline">
               {user?.email}
             </span>
+            <ThemeToggle />
             <button
               onClick={handleLogout}
-              className="px-4 py-2 text-sm font-semibold text-gray-700 hover:text-gray-900 hover:bg-gray-100 rounded-lg transition"
+              className="px-4 py-2 text-sm font-semibold text-gray-700 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white hover:bg-gray-100 dark:hover:bg-zinc-800 rounded-xl transition"
             >
               Log out
             </button>
